@@ -1,5 +1,5 @@
 <div align="center">
-Meu nome é Gustavo Kuklinski e sou pesquisador de Arte e Tecnologia.<br />
+Playing with code for a while...<br />
 <hr />
 
 <table>
