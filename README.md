@@ -2,16 +2,20 @@
 Playing with code for a while...<br />
 <hr />
 
-<table>
-  <tr>
-    <th>📬 Email</th>
-    <th>X</th>
-    <th>YouTube</th>
-  </tr>
-  <tr>
-    <td>ghc.kuklinski@gmail.com</td>
-    <td><a href="https://x.com/gustavo__martes">@gustavo__martes</a></td>
-    <td><a href="https://youtube.com/@gustavokuklinski">yt/@gustavokuklinski</a></td> 
-  </tr>
-</table>
+<div align="center" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=gustavokuklinski&show_icons=true&count_private=true&theme=transparent&title_color=00bfff&icon_color=00bfff&text_color=ffffff">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-seven.vercel.app/api?username=gustavokuklinski&show_icons=true&count_private=true&theme=default">
+    <img alt="GitHub Stats" src="https://github-readme-stats-six-seven.vercel.app/api?username=gustavokuklinski&show_icons=true&count_private=true&theme=default" height="200px">
+  </picture>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=gustavokuklinski&layout=compact&langs_count=8&theme=transparent&title_color=00bfff&text_color=ffffff">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=gustavokuklinski&layout=compact&langs_count=8&theme=default">
+    <img alt="Top Languages" src="https://github-readme-stats-six-seven.vercel.app/api/top-langs/?username=gustavokuklinski&layout=compact&langs_count=8&theme=default" height="200px">
+  </picture>
+
+</div>
+<hr />
 </div>
